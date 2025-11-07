@@ -1,0 +1,3 @@
+
+Adapter wraps a single 3rd party class.
+Facade wraps multiple internal and external classes.

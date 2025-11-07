@@ -1,0 +1,23 @@
+1. Identifying the aspects that vary.{As the pizzavselection changesvover time, you’ll have to modify this code over and over.}
+2. Encapsulating object creation in factory class.
+3. Defining a simple factory as a static method is a common technique and is often called a static factory. 
+      Because you don’t need to instantiate an object to make use of the create method. 
+      But it also has the disadvanage that you can’t subclass and change the behavior of the create method.
+
+Notes: Just another reminder: in design patterns, the phrase “implement an interface” does NOT always mean
+       “write a class the implements a Java interface, by using the “implements” keyword in the class declaration.” 
+          In the general use of the phrase, a concrete class implementing a method from a supertype (which could be a class OR interface) 
+          is still considered to be “implementing the interface” of that supertype.
+          
+ 4. There is a way to localize all the pizza making activities to the PizzaStore class, and yet give the franchises freedom to 
+    have their own regional style.
+    What we’re going to do is put the createPizza() method back into PizzaStore, but this time as an abstract method, and then create a PizzaStore
+    subclass for each regional style.  
+
+5.  The Factory Method Pattern encapsulates object creation by letting subclasses decide what objects to create.
+                                      OR
+    The Factory Method Pattern defines an interface for creating an object, but lets subclasses decide which class to instantiate.
+    Factory Method lets a class defer instantiation to subclasses.
+    
+    The abstract Creator gives you an interface with a method for creating objects, also known as the “factory method.” 
+    Only subclasses actually implement the factory method and create products.

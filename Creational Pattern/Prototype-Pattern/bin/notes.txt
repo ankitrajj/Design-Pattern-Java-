@@ -1,0 +1,1 @@
+ It is particularly useful when dealing with objects that have a large number of optional parameters or configurations. 
